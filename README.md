@@ -1,6 +1,6 @@
 # claude-skill-dap
 
-Claude Code skills: frontend-design (Anthropic, from anthropics/claude-code), ponytail (DietrichGebert/ponytail, MIT), web-design-guidelines (vercel-labs/agent-skills, MIT), security-audit (cloudflare/security-audit-skill, MIT), andrej-karpathy-skills (multica-ai/andrej-karpathy-skills, MIT) and superpowers (obra/superpowers, MIT), plus MCP servers Context7 (upstash/context7, MIT), Playwright (microsoft/playwright-mcp, Apache-2.0), GitHub (github/github-mcp-server, MIT) and WhatsApp (lharries/whatsapp-mcp, MIT).
+Claude Code skills: frontend-design (Anthropic, from anthropics/claude-code), ponytail (DietrichGebert/ponytail, MIT), web-design-guidelines (vercel-labs/agent-skills, MIT), security-audit (cloudflare/security-audit-skill, MIT), agentic-bug-hunter (awarexone/Agentic-Bug-Hunter, MIT), andrej-karpathy-skills (multica-ai/andrej-karpathy-skills, MIT) and superpowers (obra/superpowers, MIT), plus MCP servers Context7 (upstash/context7, MIT), Playwright (microsoft/playwright-mcp, Apache-2.0), GitHub (github/github-mcp-server, MIT) and WhatsApp (lharries/whatsapp-mcp, MIT).
 
 ## Install
 
@@ -11,6 +11,7 @@ In Claude Code:
 /plugin install frontend-design --marketplace Kaleb4B/claude-skill-dap
 /plugin install web-design-guidelines --marketplace Kaleb4B/claude-skill-dap
 /plugin install security-audit --marketplace Kaleb4B/claude-skill-dap
+/plugin install agentic-bug-hunter --marketplace Kaleb4B/claude-skill-dap
 /plugin install context7 --marketplace Kaleb4B/claude-skill-dap
 /plugin install playwright --marketplace Kaleb4B/claude-skill-dap
 /plugin install github --marketplace Kaleb4B/claude-skill-dap
@@ -47,6 +48,10 @@ Create the token at https://github.com/settings/personal-access-tokens/new and g
 ## Security audit
 
 The `security-audit` skill runs a six-phase audit of the current repository: reconnaissance, coverage-led hunting, candidate validation, structured `findings.json`, independent verification, and a final `REPORT.md`. Ask Claude to "run a security audit on this repo". It spawns many subagents, so a full run takes a while and uses a lot of tokens. The bundled validators need Node.js. Only audit code you own or are authorized to test.
+
+## Agentic bug hunter
+
+The `agentic-bug-hunter` skill (full mirror of awarexone/Agentic-Bug-Hunter, MIT) drives an AI bug-bounty pipeline: recon → learn → hunt → validate (7-Question Gate) → chain → report, covering web, API, LLM/AI and cloud vuln classes. It bundles a standalone `bughunter` CLI (`pipx install agentic-bug-hunter`) and slash commands. Full recon also needs external tools (subfinder, httpx, nuclei, katana, ffuf, nmap) — install them with the bundled `install_tools.sh`. **Only run recon/hunt against assets you own or targets explicitly in scope of an authorized bug bounty program.**
 
 ## WhatsApp
 

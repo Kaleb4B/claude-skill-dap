@@ -35,6 +35,15 @@
       ]
     },
     {
+      "name": "agentic-bug-hunter",
+      "description": "AI bug bounty workflow: recon, hunt, validate (7-Question Gate), chain and report (awarexone/Agentic-Bug-Hunter, MIT). Authorized scope only.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./.claude/skills/agentic-bug-hunter"
+      ]
+    },
+    {
       "name": "security-audit",
       "description": "Cloudflare's multi-phase security audit skill (cloudflare/security-audit-skill, MIT) for repos you own.",
       "source": "./",
