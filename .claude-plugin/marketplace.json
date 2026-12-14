@@ -4,7 +4,7 @@
     "name": "kaleb4b"
   },
   "metadata": {
-    "description": "Claude Code skills (ponytail, frontend-design, web-design-guidelines, security-audit, karpathy-guidelines, superpowers) and MCP servers (Context7, Playwright, GitHub, WhatsApp)."
+    "description": "Claude Code skills (ponytail, frontend-design, web-design-guidelines, security-audit, karpathy-guidelines, superpowers, REA reverse engineering) and MCP servers (Context7, Playwright, GitHub, WhatsApp)."
   },
   "plugins": [
     {
@@ -86,6 +86,15 @@
       "source": {
         "source": "github",
         "repo": "obra/superpowers"
+      }
+    },
+    {
+      "name": "rea",
+      "description": "REA: Reverse Engineer Anything (morluto/rea, MIT): skill + MCP server to inspect native binaries, JS/Electron apps, .NET assemblies and websites. Needs Node.js.",
+      "source": {
+        "source": "npm",
+        "package": "rea-agents",
+        "version": "7.0.0"
       }
     }
   ]
