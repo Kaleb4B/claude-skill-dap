@@ -91,11 +91,7 @@
     {
       "name": "rea",
       "description": "REA: Reverse Engineer Anything (morluto/rea, MIT): skill + MCP server to inspect native binaries, JS/Electron apps, .NET assemblies and websites. Needs Node.js.",
-      "source": {
-        "source": "npm",
-        "package": "rea-agents",
-        "version": "7.0.0"
-      }
+      "source": "./plugins/rea"
     }
   ]
 }
