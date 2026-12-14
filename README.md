@@ -1,6 +1,6 @@
 # claude-skill-dap
 
-Claude Code skills: frontend-design (Anthropic, from anthropics/claude-code), ponytail (DietrichGebert/ponytail, MIT), web-design-guidelines (vercel-labs/agent-skills, MIT), security-audit (cloudflare/security-audit-skill, MIT), agentic-bug-hunter (awarexone/Agentic-Bug-Hunter, MIT), andrej-karpathy-skills (multica-ai/andrej-karpathy-skills, MIT) and superpowers (obra/superpowers, MIT), plus MCP servers Context7 (upstash/context7, MIT), Playwright (microsoft/playwright-mcp, Apache-2.0), GitHub (github/github-mcp-server, MIT) and WhatsApp (lharries/whatsapp-mcp, MIT).
+Claude Code skills: frontend-design (Anthropic, from anthropics/claude-code), ponytail (DietrichGebert/ponytail, MIT), web-design-guidelines (vercel-labs/agent-skills, MIT), security-audit (cloudflare/security-audit-skill, MIT), agentic-bug-hunter (awarexone/Agentic-Bug-Hunter, MIT), andrej-karpathy-skills (multica-ai/andrej-karpathy-skills, MIT) superpowers (obra/superpowers, MIT) and rea (morluto/rea, MIT), plus MCP servers Context7 (upstash/context7, MIT), Playwright (microsoft/playwright-mcp, Apache-2.0), GitHub (github/github-mcp-server, MIT) and WhatsApp (lharries/whatsapp-mcp, MIT).
 
 ## Install
 
@@ -18,6 +18,7 @@ In Claude Code:
 /plugin install whatsapp --marketplace Kaleb4B/claude-skill-dap
 /plugin install andrej-karpathy-skills --marketplace Kaleb4B/claude-skill-dap
 /plugin install superpowers --marketplace Kaleb4B/claude-skill-dap
+/plugin install rea --marketplace Kaleb4B/claude-skill-dap
 ```
 
 On Claude Code older than 2.1.275, add the marketplace first:
@@ -26,6 +27,10 @@ On Claude Code older than 2.1.275, add the marketplace first:
 /plugin marketplace add Kaleb4B/claude-skill-dap
 /plugin install ponytail@claude-skill-dap
 ```
+
+## REA (Reverse Engineer Anything)
+
+The `rea` plugin installs morluto/rea from the `rea-agents` npm package (pinned to 7.0.0): the `reverse-engineer-anything` skill plus the REA MCP server. Ask Claude how a feature in an app, game or website works and it can inspect the binary, JS/Electron bundle, .NET assembly or site, and show the evidence. Needs Node.js; native analysis works best with Hopper, Ghidra, IDA or Kuna installed. Only analyze software you're allowed to inspect. Full guide: https://rea.tools/get-started/
 
 ## Context7
 
