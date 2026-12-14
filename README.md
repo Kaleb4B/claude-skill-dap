@@ -30,7 +30,7 @@ On Claude Code older than 2.1.275, add the marketplace first:
 
 ## REA (Reverse Engineer Anything)
 
-The `rea` plugin installs morluto/rea from the `rea-agents` npm package (pinned to 7.0.0): the `reverse-engineer-anything` skill plus the REA MCP server. Ask Claude how a feature in an app, game or website works and it can inspect the binary, JS/Electron bundle, .NET assembly or site, and show the evidence. Needs Node.js; native analysis works best with Hopper, Ghidra, IDA or Kuna installed. Only analyze software you're allowed to inspect. Full guide: https://rea.tools/get-started/
+The `rea` plugin is stored in this repo (`plugins/rea`): the `reverse-engineer-anything` skill from morluto/rea plus an MCP server entry that runs `npx -y rea-agents@7.0.0 mcp`. Installing the plugin is quick; the `rea-agents` npm package is only downloaded the first time Claude Code starts the REA MCP server. Ask Claude how a feature in an app, game or website works and it can inspect the binary, JS/Electron bundle, .NET assembly or site, and show the evidence. Needs Node.js; native analysis works best with Hopper, Ghidra, IDA or Kuna installed. Only analyze software you're allowed to inspect. Full guide: https://rea.tools/get-started/
 
 ## Context7
 

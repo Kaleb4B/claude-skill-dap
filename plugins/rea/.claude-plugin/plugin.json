@@ -1,0 +1,10 @@
+{
+  "name": "rea",
+  "version": "7.0.0",
+  "description": "REA: Reverse Engineer Anything (morluto/rea, MIT). Skill plus MCP server for native binaries, JS/Electron apps, .NET assemblies and websites.",
+  "author": { "name": "morluto", "url": "https://github.com/morluto" },
+  "homepage": "https://rea.tools/",
+  "repository": "https://github.com/morluto/rea",
+  "license": "MIT",
+  "keywords": ["reverse-engineering", "binary-analysis", "decompiler", "mcp-server"]
+}
